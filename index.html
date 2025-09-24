@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limp&Luz: Plataforma de Impacto Social</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+
+    <header id="header" class="bg-white/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-xl font-bold text-[#6B4F46]">Limp<span class="text-[#A47A6A]">&</span>Luz</div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#problema" class="nav-link text-gray-600 hover:text-[#A47A6A]">O Problema</a>
+                    <a href="#solucao" class="nav-link text-gray-600 hover:text-[#A47A6A]">A Solução</a>
+                    <a href="#impacto" class="nav-link text-gray-600 hover:text-[#A47A6A]">Nosso Impacto</a>
+                    <a href="#modelo" class="nav-link text-gray-600 hover:text-[#A47A6A]">Modelo</a>
+                    <a href="#futuro" class="nav-link text-gray-600 hover:text-[#A47A6A]">Visão</a>
+                </nav>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-600 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden">
+             <a href="#problema" class="block py-2 px-6 text-sm text-gray-700 hover:bg-[#FDFBF8]">O Problema</a>
+             <a href="#solucao" class="block py-2 px-6 text-sm text-gray-700 hover:bg-[#FDFBF8]">A Solução</a>
+             <a href="#impacto" class="block py-2 px-6 text-sm text-gray-700 hover:bg-[#FDFBF8]">Nosso Impacto</a>
+             <a href="#modelo" class="block py-2 px-6 text-sm text-gray-700 hover:bg-[#FDFBF8]">Modelo</a>
+             <a href="#futuro" class="block py-2 px-6 text-sm text-gray-700 hover:bg-[#FDFBF8]">Visão</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+            <div class="absolute inset-0 bg-black/40"></div>
+            <div class="relative container mx-auto px-6 text-center text-white">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 text-shadow leading-tight">Não é apenas limpeza. <br>É transformação e oportunidade.</h1>
+                <p class="text-lg md:text-2xl max-w-3xl mx-auto text-shadow">Limp&Luz é a plataforma que conecta lares a profissionais qualificadas, capacitando e empoderando através da educação e do trabalho decente.</p>
+            </div>
+        </section>
+
+        <section id="problema" class="py-20 md:py-32 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6B4F46]">O Problema Social que Ignoramos</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">O setor de trabalho doméstico no Brasil é marcado pela informalidade e vulnerabilidade, afetando milhões de profissionais, em sua maioria mulheres, e perpetuando um ciclo de desigualdade.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-[#FDFBF8] p-8 rounded-lg shadow-sm">
+                        <h3 class="text-2xl font-bold text-[#A47A6A]">Informalidade</h3>
+                        <p class="mt-2 text-gray-600">Milhões de profissionais trabalham sem garantias, enfrentando instabilidade financeira e falta de acesso a direitos básicos.</p>
+                    </div>
+                    <div class="bg-[#FDFBF8] p-8 rounded-lg shadow-sm">
+                        <h3 class="text-2xl font-bold text-[#A47A6A]">Baixa Remuneração</h3>
+                        <p class="mt-2 text-gray-600">A falta de padronização e qualificação resulta em uma remuneração que muitas vezes não reflete o valor e o esforço do trabalho.</p>
+                    </div>
+                    <div class="bg-[#FDFBF8] p-8 rounded-lg shadow-sm">
+                        <h3 class="text-2xl font-bold text-[#A47A6A]">Falta de Perspectiva</h3>
+                        <p class="mt-2 text-gray-600">Sem acesso à educação continuada e ferramentas de gestão, o crescimento profissional e a ascensão social tornam-se quase impossíveis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="solucao" class="py-20 md:py-32 bg-[#FDFBF8]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6B4F46]">Nossa Solução: Uma Plataforma de Dupla Via</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Desenvolvemos uma ferramenta completa que beneficia tanto os clientes que buscam um serviço de qualidade quanto as profissionais que buscam uma carreira de sucesso.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="bg-white p-8 rounded-lg shadow-md card-hover-effect">
+                        <h3 class="text-2xl font-bold text-[#A47A6A] mb-4">Para Clientes</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">✔</span> Contratação fácil, segura e transparente.</li>
+                            <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">✔</span> Acesso a profissionais qualificadas e treinadas.</li>
+                            <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">✔</span> Certeza de estar contribuindo para uma causa social justa.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-md card-hover-effect">
+                        <h3 class="text-2xl font-bold text-[#A47A6A] mb-4">Para Profissionais (Parceiras)</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">✔</span> Ferramenta completa para gestão da carreira.</li>
+                            <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">✔</span> Conexão com uma ampla e segura base de clientes.</li>
+                            <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">✔</span> Acesso exclusivo a uma biblioteca de mini-cursos.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-16">
+                    <h3 class="text-center text-2xl font-bold text-[#6B4F46] mb-8">Módulos de Capacitação Contínua</h3>
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-white text-center p-6 rounded-lg border border-gray-200 card-hover-effect">
+                            <p class="font-bold text-lg text-[#A47A6A]">Técnicas Profissionais</p>
+                            <p class="text-sm text-gray-500 mt-1">Limpeza, organização e otimização do tempo.</p>
+                        </div>
+                        <div class="bg-white text-center p-6 rounded-lg border border-gray-200 card-hover-effect">
+                            <p class="font-bold text-lg text-[#A47A6A]">Sustentabilidade</p>
+                            <p class="text-sm text-gray-500 mt-1">Uso de produtos ecológicos e práticas sustentáveis.</p>
+                        </div>
+                        <div class="bg-white text-center p-6 rounded-lg border border-gray-200 card-hover-effect">
+                            <p class="font-bold text-lg text-[#A47A6A]">Educação Financeira</p>
+                            <p class="text-sm text-gray-500 mt-1">Precificação, orçamento pessoal e gestão de ganhos.</p>
+                        </div>
+                        <div class="bg-white text-center p-6 rounded-lg border border-gray-200 card-hover-effect">
+                            <p class="font-bold text-lg text-[#A47A6A]">Carreira e Cliente</p>
+                            <p class="text-sm text-gray-500 mt-1">Comunicação, direitos e atendimento de excelência.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="impacto" class="py-20 md:py-32 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6B4F46]">Nosso Impacto: Alinhado aos ODS da ONU</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Nossa plataforma foi desenhada para gerar impacto real e mensurável, contribuindo diretamente para os Objetivos de Desenvolvimento Sustentável. Clique em uma área do gráfico para explorar como geramos valor.</p>
+                </div>
+                <div class="flex flex-col lg:flex-row items-center gap-10">
+                    <div class="w-full lg:w-1/2">
+                        <div class="chart-container">
+                            <canvas id="odsChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2">
+                        <div id="ods-info" class="bg-[#FDFBF8] p-8 rounded-lg min-h-[300px] transition-all duration-300">
+                            <h3 id="ods-title" class="text-2xl font-bold text-[#A47A6A] mb-4">Selecione um ODS</h3>
+                            <p id="ods-description" class="text-gray-700">Explore o gráfico para ver como cada funcionalidade da nossa plataforma contribui para um futuro mais justo e sustentável, abordando desafios globais de forma local e efetiva.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="modelo" class="py-20 md:py-32 bg-[#FDFBF8]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6B4F46]">Modelo de Negócio Sustentável e de Impacto</h2>
+                     <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Criamos um ciclo virtuoso onde o sucesso financeiro está diretamente ligado à ampliação do nosso impacto social, garantindo a sustentabilidade e o crescimento da nossa missão.</p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4 text-center">
+                    <div class="bg-white p-6 rounded-lg shadow-sm w-full md:w-1/4">
+                        <h4 class="font-bold text-lg text-[#A47A6A]">Transação na Plataforma</h4>
+                        <p class="text-sm text-gray-500">Cliente contrata um serviço.</p>
+                    </div>
+                    <div class="text-2xl font-bold text-[#A47A6A] my-4 md:my-0 transform md:-rotate-0">➔</div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm w-full md:w-1/4">
+                        <h4 class="font-bold text-lg text-[#A47A6A]">Fonte de Receita</h4>
+                        <p class="text-sm text-gray-500">Taxa de serviço transparente sobre o valor da transação.</p>
+                    </div>
+                    <div class="text-2xl font-bold text-[#A47A6A] my-4 md:my-0 transform md:-rotate-0">➔</div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm w-full md:w-1/4">
+                        <h4 class="font-bold text-lg text-[#A47A6A]">Reinvestimento de Impacto</h4>
+                        <p class="text-sm text-gray-500">Parte da receita é reinvestida na criação de novos cursos e ferramentas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="futuro" class="py-20 md:py-32 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6B4F46]">Escalabilidade e Visão de Futuro</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Nosso modelo foi construído para crescer. Planejamos expandir nosso impacto através de uma estratégia clara e fases bem definidas.</p>
+                </div>
+                <div class="relative">
+                    <div class="border-l-2 border-[#A47A6A] absolute h-full top-0 left-1/2 -ml-px"></div>
+                    <div class="grid md:grid-cols-2 gap-x-12">
+                        
+                        <div class="mb-8 flex justify-end">
+                            <div class="md:text-right w-full md:w-3/4 p-6 bg-[#FDFBF8] rounded-lg shadow-md card-hover-effect">
+                                <p class="text-lg font-bold text-[#A47A6A]">1. Expansão Geográfica</p>
+                                <p class="text-gray-600 mt-2">Iniciar em uma capital e expandir progressivamente para outras grandes cidades e regiões metropolitanas.</p>
+                            </div>
+                        </div>
+                        <div></div>
+                        
+                        <div></div>
+                        <div class="mb-8 flex justify-start">
+                            <div class="w-full md:w-3/4 p-6 bg-[#FDFBF8] rounded-lg shadow-md card-hover-effect">
+                                <p class="text-lg font-bold text-[#A47A6A]">2. Diversificação de Serviços</p>
+                                <p class="text-gray-600 mt-2">Ampliar o portfólio para incluir serviços como passadoria, jardinagem e pequenas manutenções, sempre com o pilar da capacitação.</p>
+                            </div>
+                        </div>
+
+                        <div class="mb-8 flex justify-end">
+                            <div class="md:text-right w-full md:w-3/4 p-6 bg-[#FDFBF8] rounded-lg shadow-md card-hover-effect">
+                                <p class="text-lg font-bold text-[#A47A6A]">3. Parcerias Estratégicas</p>
+                                <p class="text-gray-600 mt-2">Firmar parcerias com fabricantes de produtos sustentáveis, instituições de microcrédito e programas de formalização (MEI).</p>
+                            </div>
+                        </div>
+                        <div></div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#6B4F46] text-white">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <h3 class="text-2xl font-bold">Limp<span class="text-[#f2d5c9]">&</span>Luz</h3>
+            <p class="mt-4 max-w-2xl mx-auto">A Limp&Luz não é apenas um aplicativo; é um movimento de valorização e transformação. Ao unir tecnologia, educação e um modelo de negócio justo, geramos um ciclo virtuoso de prosperidade e impacto social.</p>
+            <div class="mt-6 text-sm">
+                &copy; <span id="year"></span> Limp&Luz. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
